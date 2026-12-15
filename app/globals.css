@@ -7,3 +7,24 @@
     @apply bg-amber-50 m-4 text-[1rem];
   }
 }
+
+@layer components {
+  .post-form {
+    @apply flex flex-col gap-3 max-w-md;
+  }
+  .post-form label {
+    @apply flex flex-col gap-1;
+  }
+  .post-form input,
+  .post-form textarea,
+  .post-form button {
+    @apply border border-gray-400 rounded px-2 py-1;
+  }
+  .post-form input,
+  .post-form textarea {
+    @apply w-full;
+  }
+  .post-form button {
+    @apply self-start;
+  }
+}
