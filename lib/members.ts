@@ -3,7 +3,7 @@ import { pool } from "@/lib/db";
 import { Member } from "@/lib/types";
 
 // DB를 거치기 전에 id 값이 양의 정수가 맞는지 먼저 판단하는 함수
-export function isValidMemberId(id: number): boolean {
+function isValidMemberId(id: number): boolean {
   if (Number.isInteger(id) && id > 0) {
     return true;
   } else {
