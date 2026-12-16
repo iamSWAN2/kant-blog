@@ -21,7 +21,9 @@ export default function MemberForm() {
         passwordConfirm
         <input name="passwordConfirm" type="password" required></input>
       </label>
-      <button>저장</button>
+      <button type="submit" disabled={pending}>
+        {pending ? "저장 중..." : "저장"}
+      </button>
     </form>
   );
 }
