@@ -1,7 +1,13 @@
 "use client";
+
+import { useActionState } from "react";
+import { createMember } from "@/app/members/actions";
+
 export default function MemberForm() {
+  const [state, formAction, pending] = useActionState(createMember, "");
   return (
-    <form action="">
+    <form action={formAction} className="post-form">
+      <p>{state}</p>
       <label htmlFor="">
         email<input name="email" required></input>
       </label>
@@ -9,11 +15,13 @@ export default function MemberForm() {
         name<input name="name" required></input>
       </label>
       <label htmlFor="">
-        password<input name="password" required></input>
+        password<input name="password" type="password" required></input>
       </label>
       <label htmlFor="">
-        passwordConfirm<input name="passwordConfirm" required></input>
+        passwordConfirm
+        <input name="passwordConfirm" type="password" required></input>
       </label>
+      <button>저장</button>
     </form>
   );
 }
