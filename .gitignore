@@ -24,6 +24,8 @@
 .DS_Store
 *.pem
 
+/certs
+
 # debug
 npm-debug.log*
 yarn-debug.log*
